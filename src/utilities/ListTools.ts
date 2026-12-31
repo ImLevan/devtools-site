@@ -599,6 +599,14 @@ export const allTools: Tool[] = [
     imgtitle: "agent-qa",
     href: 'https://github.com/vostride/agent-qa',
     tooltype: 'ai'
+  },
+  {
+    title: "Zipline",
+    description: "Zipline runs GitHub Actions build, test and deploy jobs on managed Linux runners, from 2 to 64 vCPU.",
+    icon: "/imgs/zipline.svg",
+    imgtitle: "zipline",
+    href: 'https://zipline.fast/',
+    tooltype: 'deploys'
   }
   // add more tools here
 ];
